@@ -25,26 +25,6 @@ scikit-learn
 nltk
 ```
 
-## 🔧 Installation
-
-1. Clone the repository:
-```bash
-git clone https://github.com/bruteforce1127/Emotion_finder_using_NLP_and_MachineLearning.git
-cd Emotion_finder_using_NLP_and_MachineLearning
-```
-
-2. Install required packages:
-```bash
-pip install numpy pandas matplotlib seaborn scikit-learn nltk
-```
-
-3. Download NLTK data:
-```python
-import nltk
-nltk.download('punkt')
-nltk.download('stopwords')
-```
-
 ## 📊 Data Requirements
 
 The project expects a training file `train.txt` with the following format:
@@ -143,5 +123,5 @@ The project includes matplotlib and seaborn for potential data visualization and
 
 ## 👨‍💻 Author
 
-**bruteforce1127**
-- GitHub: [@bruteforce1127](https://github.com/bruteforce1127)
+**Deepanshu Chauhan**
+- GitHub: [@deepanshu160105](https://github.com/deepanshu160105)
